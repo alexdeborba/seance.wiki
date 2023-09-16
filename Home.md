@@ -13,9 +13,8 @@ Whether you are here to delve into its intricacies, to contribute, or simply to 
    - [Accessing](#accessing-séance-block-patterns)
    - [Integration](#integrating-a-séance-block-pattern)
    - [Fine-tuning](#fine-tuning-the-experience)
-- [Contribution Guidelines](CONTRIBUTING.md)
-- [License](LICENSE.md)
-- [Support & Community](SUPPORT.md)
+- [Contribution Guidelines](https://github.com/alexdeborba/seance/blob/main/CONTRIBUTING.md)
+- [License](https://github.com/alexdeborba/seance/blob/main/LICENSE)
 
 ## Installation
 
