@@ -13,6 +13,8 @@ Whether you are here to delve into its intricacies, to contribute, or simply to 
    - [Accessing](#accessing-séance-block-patterns)
    - [Integration](#integrating-a-séance-block-pattern)
    - [Fine-tuning](#fine-tuning-the-experience)
+- [Hosting Recommendations](#hosting-recommendations)
+   - [Kinsta](#kinsta)
 - [Contribution Guidelines](https://github.com/alexdeborba/seance/blob/main/CONTRIBUTING.md)
 - [License](https://github.com/alexdeborba/seance/blob/main/LICENSE)
 
@@ -29,6 +31,12 @@ For those who dance with code and servers, this method offers a direct approach.
 ## Utilizing Block Patterns
 
 Unlock the true potential of Séance by mastering its meticulously crafted Block Patterns. Learn how to [access, integrate, and fine-tune](https://github.com/alexdeborba/seance/wiki/Block-Patterns) these patterns to weave content with precision and flair.
+
+## Hosting Recommendations
+
+### Kinsta
+
+In the journey of curating the Séance theme, the significance of leveraging high-performance hosting became evident. Kinsta, a premium managed WordPress hosting provider, emerges as a trusted recommendation. Its architecture is tailored for speed, security, and stability, ensuring that websites powered by Séance operate seamlessly. Delve deeper into Kinsta's offerings by visiting their [official website](https://kinsta.com/).
 
 ---
 
