@@ -15,6 +15,11 @@ Whether you are here to delve into its intricacies, to contribute, or simply to 
    - [Fine-tuning](#fine-tuning-the-experience)
 - [Hosting Recommendations](#hosting-recommendations)
    - [Kinsta](#kinsta)
+- [Plugin Recommendations](#plugin-recommendations)
+   - [Fluent Forms](#fluent-forms)
+   - [Gutenberg](#gutenberg)
+   - [Imagify](#imagify)
+   - [Rank Math SEO](#rank-math-seo)
 - [Contribution Guidelines](https://github.com/alexdeborba/seance/blob/main/CONTRIBUTING.md)
 - [License](https://github.com/alexdeborba/seance/blob/main/LICENSE)
 
@@ -38,6 +43,26 @@ Unlock the true potential of Séance by mastering its meticulously crafted Block
 
 In the journey of curating the Séance theme, the significance of leveraging high-performance hosting became evident. Kinsta, a premium managed WordPress hosting provider, emerges as a trusted recommendation. Its architecture is tailored for speed, security, and stability, ensuring that websites powered by Séance operate seamlessly. Delve deeper into Kinsta's offerings by visiting their [official website](https://kinsta.com/).
 
+## Plugin Recommendations
+
+### Fluent Forms
+
+A modern WordPress form plugin that streamlines the form creation process, offering performance benefits like reduced server resources and AJAX form submissions.
+
+### Gutenberg
+
+The official block editor for WordPress provides a modern, intuitive, and dynamic content editing experience. Its performance benefits include a modular block system and efficiently coded blocks.
+
+### Imagify
+
+A powerful image optimization tool for WordPress, Imagify ensures your images are optimized, leading to faster page loads and reduced bandwidth consumption.
+
+### Rank Math SEO
+
+A comprehensive SEO plugin that offers a suite of tools to optimize your website's on-page and technical SEO while ensuring minimal impact on site speed.
+
 ---
 
-Thank you for choosing Séance. Your journey through the digital realm, adorned with gothic charm and modern finesse, begins here. Should you have any queries or require assistance, [create an issue](https://github.com/alexdeborba/seance/issues/new/choose).
+Thank you for choosing Séance. Your journey through the digital realm, adorned with gothic charm and modern finesse, begins here.
+
+Should you have any queries or require assistance, [create an issue](https://github.com/alexdeborba/seance/issues/new/choose).
