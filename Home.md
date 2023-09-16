@@ -1,1 +1,36 @@
-Welcome to the seance wiki!
+# Welcome to the Séance Documentation Wiki
+
+Embrace the allure of **Séance**, a theme that harmoniously marries gothic elegance with modern functionality. Crafted with passion, Séance is more than just a theme; it is a canvas awaiting your narrative, a platform where stories unfold, and a digital haven for content creators and readers alike.
+
+Whether you are here to delve into its intricacies, to contribute, or simply to admire, this repository is your gateway to understanding and harnessing the power of Séance.
+
+## Table of Contents
+
+- [Installation](#installation)
+   - [Via WordPress Dashboard](#via-wordpress-dashboard)
+   - [Via SFTP from GitHub Repository](#via-sftp-from-github-repository)
+- [Utilizing Block Patterns](#utilizing-block-patterns)
+   - [Accessing](#accessing-séance-block-patterns)
+   - [Integration](#integrating-a-séance-block-pattern)
+   - [Fine-tuning](#fine-tuning-the-experience)
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [License](LICENSE.md)
+- [Support & Community](SUPPORT.md)
+
+## Installation
+
+### Via WordPress Dashboard
+
+A simple and intuitive method for those who prefer the familiarity of WordPress's dashboard. Read the detailed [installation guide](INSTALLATION.md#installation-via-wordpress-themes-dashboard) for step-by-step instructions.
+
+### Via SFTP from GitHub Repository
+
+For those who dance with code and servers, this method offers a direct approach. Dive deep into the [installation guide](INSTALLATION.md#installation-via-sftp-from-github-repository) to understand this process.
+
+## Utilizing Block Patterns
+
+Unlock the true potential of Séance by mastering its meticulously crafted Block Patterns. Learn how to [access, integrate, and fine-tune](BLOCK-PATTERNS.md) these patterns to weave content with precision and flair.
+
+---
+
+Thank you for choosing Séance. Your journey through the digital realm, adorned with gothic charm and modern finesse, begins here. Should you have any queries or require assistance, our [support community](SUPPORT.md) is ever-ready to assist.
