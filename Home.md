@@ -37,27 +37,27 @@ For those who dance with code and servers, this method offers a direct approach.
 
 Unlock the true potential of Séance by mastering its meticulously crafted Block Patterns. Learn how to [access, integrate, and fine-tune](https://github.com/alexdeborba/seance/wiki/Block-Patterns) these patterns to weave content with precision and flair.
 
-## Hosting Recommendations
+## [Hosting Recommendations](https://github.com/alexdeborba/seance/wiki/Hosting-Recommendations)
 
-### Kinsta
+### [Kinsta](https://github.com/alexdeborba/seance/wiki/Hosting-Recommendations#kinsta)
 
 In the journey of curating the Séance theme, the significance of leveraging high-performance hosting became evident. Kinsta, a premium managed WordPress hosting provider, emerges as a trusted recommendation. Its architecture is tailored for speed, security, and stability, ensuring that websites powered by Séance operate seamlessly. Delve deeper into Kinsta's offerings by visiting their [official website](https://kinsta.com/).
 
-## Plugin Recommendations
+## [Plugin Recommendations](https://github.com/alexdeborba/seance/wiki/Plugin-Recommendations)
 
-### Fluent Forms
+### [Fluent Forms](https://github.com/alexdeborba/seance/wiki/Plugin-Recommendations#fluent-forms)
 
 A modern WordPress form plugin that streamlines the form creation process, offering performance benefits like reduced server resources and AJAX form submissions.
 
-### Gutenberg
+### [Gutenberg](https://github.com/alexdeborba/seance/wiki/Plugin-Recommendations#gutenberg)
 
 The official block editor for WordPress provides a modern, intuitive, and dynamic content editing experience. Its performance benefits include a modular block system and efficiently coded blocks.
 
-### Imagify
+### [Imagify](https://github.com/alexdeborba/seance/wiki/Plugin-Recommendations#imagify)
 
 A powerful image optimization tool for WordPress, Imagify ensures your images are optimized, leading to faster page loads and reduced bandwidth consumption.
 
-### Rank Math SEO
+### [Rank Math SEO](https://github.com/alexdeborba/seance/wiki/Plugin-Recommendations#rank-math-seo)
 
 A comprehensive SEO plugin that offers a suite of tools to optimize your website's on-page and technical SEO while ensuring minimal impact on site speed.
 
