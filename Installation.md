@@ -1,6 +1,6 @@
-# Séance WordPress FSE Theme Installation Guide
+# Séance Installation Guide
 
-Séance, a design marvel, bridges the gap between aesthetics and functionality. This guide will walk you through the installation process of the Séance FSE Theme for your WordPress website. With its minimalist yet bold design, this theme is tailored to infuse your site with a touch of gothic elegance, all while ensuring accessibility for all viewers.
+Séance, a design marvel, bridges the gap between aesthetics and functionality. This guide will walk you through the installation process of the Séance theme for your WordPress website. With its minimalist yet bold design, this theme is tailored to infuse your site with a touch of gothic elegance, all while ensuring accessibility for all viewers.
 
 ## Installation via WordPress Themes Dashboard
 
@@ -19,18 +19,18 @@ Séance, a design marvel, bridges the gap between aesthetics and functionality. 
 ## Installation via SFTP from GitHub Repository
 
 1. **Downloading from GitHub**:
-   - Venture into the [official Séance GitHub repository](https://github.com/alexdeborba/seance/releases). 
-   - On the right-hand side, you'll notice a button labeled 'Code'. Click on it and choose the 'Download ZIP' option, allowing the theme's essence to be captured in a compressed file.
+   - Venture into the [official releases](https://github.com/alexdeborba/seance/releases). 
+   - On the bottom, you will notice an anchor labeled 'Assets'. Click on it and choose the 'Source code (zip)' option, allowing the theme's essence to be captured in a compressed file.
 
 2. **Connecting via SFTP**:
    - Using your favorite SFTP client, connect to your web server. Navigate to the `/wp-content/themes/` directory, a sanctum where WordPress themes reside.
 
 3. **Uploading Séance**:
    - Unzip the downloaded Séance theme. 
-   - Upload the extracted folder to the `/wp-content/themes/` directory, as if you're placing a cherished book onto a grand library shelf.
+   - Upload the extracted folder to the `/wp-content/themes/` directory, as if you are placing a cherished book onto a grand library shelf.
 
 4. **Activation via Dashboard**:
-   - Return to your WordPress dashboard. Under 'Appearance' > 'Themes', you'll find Séance patiently waiting.
+   - Return to your WordPress dashboard. Under 'Appearance' > 'Themes', you will find Séance patiently waiting.
    - Click 'Activate' to let Séance's gothic charm permeate your website.
 
 ---
